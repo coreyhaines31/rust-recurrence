@@ -17,7 +17,7 @@ pub enum ErrorKind {
     Unsupported,
     /// Nothing bounds the rule: no COUNT, no UNTIL, no maximum count and no end date.
     MissingLimit,
-    /// The expansion would return more than `MAX_OCCURRENCES` values.
+    /// The expansion would return more than [`MAX_OCCURRENCES`](crate::MAX_OCCURRENCES) values.
     TooMany,
     /// The expansion scanned more periods than its scan limit allows.
     ScanLimit,
