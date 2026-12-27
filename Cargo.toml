@@ -1,0 +1,18 @@
+[package]
+name = "recurrence"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Parses iCalendar (RFC 5545) RRULE recurrence rules and lists their occurrence dates"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-recurrence"
+readme = "README.md"
+keywords = ["rrule", "recurrence", "icalendar", "rfc5545", "calendar"]
+categories = ["date-and-time", "command-line-utilities"]
+
+[lib]
+name = "recurrence"
+path = "src/lib.rs"
+
+
+[dependencies]
