@@ -14,5 +14,8 @@ categories = ["date-and-time", "command-line-utilities"]
 name = "recurrence"
 path = "src/lib.rs"
 
+[[bin]]
+name = "recur"
+path = "src/main.rs"
 
 [dependencies]
